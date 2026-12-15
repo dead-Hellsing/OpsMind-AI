@@ -101,7 +101,13 @@ async def lifespan(app):
 
 
 app = FastAPI(title="OpsMind API", version="2.0.0", lifespan=lifespan, docs_url=None, redoc_url=None)
-allowed_hosts = ["localhost", "127.0.0.1", "[::1]", "testserver"]
+allowed_hosts = [
+    "localhost",
+    "127.0.0.1",
+    "[::1]",
+    "testserver",
+    "opsmind-ai-production.up.railway.app"
+]
 
 render_host = os.getenv("RAILWAY_PUBLIC_DOMAIN") or os.getenv("RENDER_EXTERNAL_HOSTNAME")
 

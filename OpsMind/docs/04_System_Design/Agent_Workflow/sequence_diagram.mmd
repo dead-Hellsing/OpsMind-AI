@@ -1,0 +1,54 @@
+sequenceDiagram
+    autonumber
+    actor M as Manager
+    participant UI as Web UI
+    participant BE as Python Backend
+    participant DB as SQLite (queries.py)
+    participant OA as Operations Agent
+    participant PA as Problem-Solving Agent
+    participant G as Gemini API
+
+    M->>UI: Add employees, skills, projects
+    UI->>BE: validate and save
+    BE->>DB: insert
+    M->>UI: Create task
+    UI->>BE: validate and save (Pending, assigned_to NULL)
+    BE->>DB: insert task + required skills + dependencies
+
+    Note over OA: Planning
+    BE->>OA: start planning for task
+    OA->>DB: get_unassigned_tasks / get_available_employees_with_skills
+    OA->>BE: compute skill match, availability, score
+    OA->>G: explain top candidate (data only)
+    G-->>OA: reasoning text
+    OA->>DB: save_agent_recommendation (ASSIGN_TASK, PENDING)
+    M->>UI: Review recommendation
+    UI->>DB: get_pending_recommendations
+    M->>UI: Approve
+    UI->>DB: record_manager_decision (APPROVED)
+    BE->>DB: assign_task_to_employee (status In Progress, workload + hours)
+
+    Note over OA: Monitoring
+    M->>UI: Update progress
+    UI->>DB: log_task_progress
+    OA->>DB: get_active_tasks_for_monitoring
+    OA->>BE: expected vs actual, risk level
+    alt Low risk
+        OA-->>UI: continue monitoring
+    else Medium / High risk
+        OA->>PA: task id + risk evidence
+        PA->>DB: get_task_full_context
+        PA->>G: diagnose causes and propose solution
+        G-->>PA: causes, evidence, confidence, solution
+        PA->>BE: validate solution (skills, workload, dependencies)
+        PA->>DB: save_agent_recommendation (PENDING)
+        M->>UI: Review recommendation
+        alt Approved
+            UI->>DB: record_manager_decision (APPROVED)
+            BE->>BE: validate action
+            BE->>DB: execute (reassign / extend deadline / ...)
+        else Rejected
+            UI->>DB: record_manager_decision (REJECTED)
+        end
+    end
+    UI-->>M: refreshed dashboard

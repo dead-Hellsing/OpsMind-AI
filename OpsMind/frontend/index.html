@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102438">
+  <title>OpsMind</title>
+  <link rel="icon" href="/assets/favicon.svg">
+  <script src="/assets/appearance-init.js"></script>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/theme.css">
+  <link rel="stylesheet" href="/assets/appearance.css">
+  <link rel="stylesheet" href="/assets/setup-guide.css?v=skills-2">
+  <script defer src="/assets/appearance.js"></script>
+  <script type="module" src="/assets/app.js?v=skills-2"></script>
+</head>
+<body>
+  <aside id="sidebar" class="sidebar">
+    <a href="#overview" class="brand">
+      <span class="brand-mark">Om</span>
+      <span>OpsMind <small class="brand-ai">AI</small></span>
+    </a>
+    <div class="workspace-label">
+      <span class="workspace-avatar">O</span><strong>Operations workspace</strong>
+    </div>
+    <nav id="navigation" aria-label="Main navigation"></nav>
+    <div class="sidebar-bottom">
+      <button type="button" class="profile" data-page="settings">
+        <span class="avatar">OM</span><span>Workspace settings</span>
+      </button>
+    </div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="icon-button" id="menu" aria-label="Toggle navigation">&#9776;</button>
+        <div class="breadcrumb">Workspace <span>/</span> <b id="breadcrumb">Overview</b></div>
+      </div>
+      <div class="topbar-right">
+        <span id="date"></span>
+        <button type="button" class="icon-button" id="refresh" aria-label="Refresh workspace">&#8635;</button>
+      </div>
+    </header>
+    <main id="main"><p class="empty">Loading workspace...</p></main>
+    <footer>OpsMind AI</footer>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <form id="editor">
+      <div class="dialog-header">
+        <h2 id="dialog-title"></h2>
+        <button type="button" class="icon-button" id="close-dialog" aria-label="Close dialog">&times;</button>
+      </div>
+      <div id="form-fields"></div>
+      <p id="form-error" role="alert"></p>
+      <div class="dialog-actions">
+        <button type="button" class="button secondary" id="cancel-dialog">Cancel</button>
+        <button type="submit" class="button primary" id="save-dialog">Save changes</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

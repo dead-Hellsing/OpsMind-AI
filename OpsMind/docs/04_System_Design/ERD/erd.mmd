@@ -1,0 +1,89 @@
+erDiagram
+    EMPLOYEES ||--o{ EMPLOYEE_SKILLS : has
+    SKILLS ||--o{ EMPLOYEE_SKILLS : "rated in"
+    PROJECTS ||--o{ TASKS : contains
+    EMPLOYEES |o--o{ TASKS : "assigned to"
+    TASKS ||--o{ TASK_SKILLS : requires
+    SKILLS ||--o{ TASK_SKILLS : "required by"
+    TASKS ||--o{ TASK_DEPENDENCIES : "depends (task_id)"
+    TASKS ||--o{ TASK_DEPENDENCIES : "prerequisite (depends_on_task_id)"
+    TASKS ||--o{ PROGRESS_HISTORY : logs
+    TASKS ||--o{ AGENT_RECOMMENDATIONS : "subject of"
+    AGENT_RECOMMENDATIONS ||--o| APPROVAL_LOGS : "decided by"
+
+    EMPLOYEES {
+        int id PK
+        text name
+        text role
+        real max_capacity_hours
+        real current_workload_hours
+        text status
+    }
+    SKILLS {
+        int id PK
+        text name UK
+        text category
+    }
+    EMPLOYEE_SKILLS {
+        int employee_id PK,FK
+        int skill_id PK,FK
+        int proficiency_level
+    }
+    PROJECTS {
+        int id PK
+        text name
+        text description
+        text start_date
+        text end_date
+        text status
+    }
+    TASKS {
+        int id PK
+        int project_id FK
+        int assigned_to FK
+        text title
+        text description
+        text priority
+        real estimated_hours
+        text start_date
+        text deadline
+        real progress_percent
+        text status
+    }
+    TASK_SKILLS {
+        int task_id PK,FK
+        int skill_id PK,FK
+        int required_level
+    }
+    TASK_DEPENDENCIES {
+        int id PK
+        int task_id FK
+        int depends_on_task_id FK
+    }
+    PROGRESS_HISTORY {
+        int id PK
+        int task_id FK
+        real progress_percent
+        real expected_percent
+        text blocker_note
+        text recorded_at
+    }
+    AGENT_RECOMMENDATIONS {
+        int id PK
+        text agent_name
+        int task_id FK
+        text recommendation_type
+        text diagnosis_summary
+        text proposed_action_json
+        text reasoning
+        real confidence_score
+        text status
+        text created_at
+    }
+    APPROVAL_LOGS {
+        int id PK
+        int recommendation_id UK,FK
+        text decision
+        text manager_note
+        text decided_at
+    }

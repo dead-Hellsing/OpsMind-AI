@@ -1,0 +1,10 @@
+Recording database: C:\Users\Abdallah khaled\OneDrive\Desktop\OpsMind\.test-runs\recording-demo-20261209\take-20261209-201513-7dd3a3.db
+INFO:     127.0.0.1:60422 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60666 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54580 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54580 - "GET /api/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54580 - "POST /api/tasks HTTP/1.1" 201 Created
+INFO:     127.0.0.1:54580 - "GET /api/tasks/5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54580 - "POST /api/tasks/5/plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54580 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57905 - "GET /api/workspace HTTP/1.1" 200 OK

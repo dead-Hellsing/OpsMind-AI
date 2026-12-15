@@ -1,0 +1,34 @@
+flowchart LR
+    M(["👤 Manager"])
+
+    UC1([UC-01 Manage Employees & Skills])
+    UC2([UC-02 Manage Projects])
+    UC3([UC-03 Manage Tasks])
+    UC4([UC-04 Update Task Progress])
+    UC9([UC-09 View Dashboard & Reports])
+    UC5([UC-05 Get Assignment Recommendation])
+    UC8([UC-08 Review Recommendation])
+    UC6([UC-06 Monitor Progress & Risk])
+    UC7([UC-07 Diagnose & Recommend Solution])
+
+    OA(["🤖 Operations Agent"])
+    PA(["🤖 Problem-Solving Agent"])
+    G(["☁️ Gemini API"])
+
+    M --- UC1
+    M --- UC2
+    M --- UC3
+    M --- UC4
+    M --- UC9
+    M --- UC5
+    M --- UC8
+
+    UC5 -. "«include»" .-> UC8
+    UC6 -. "«include» risky task" .-> UC7
+    UC7 -. "«include»" .-> UC8
+
+    UC5 --- OA
+    UC6 --- OA
+    UC7 --- PA
+    OA --- G
+    PA --- G

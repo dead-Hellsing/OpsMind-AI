@@ -1,0 +1,29 @@
+stateDiagram-v2
+    [*] --> OperationsAgent: task created / progress updated
+
+    state OperationsAgent {
+        [*] --> Planning: unassigned task
+        [*] --> Monitoring: active tasks
+        Planning --> AssignmentRecommendation: score candidates (Python)
+        Monitoring --> RiskAssessment: expected vs actual (Python)
+    }
+
+    OperationsAgent --> HumanApproval: assignment recommendation
+    OperationsAgent --> RiskCheck: monitoring result
+    RiskCheck --> OperationsAgent: Low risk, keep monitoring
+    RiskCheck --> ProblemSolvingAgent: Medium / High risk
+
+    state ProblemSolvingAgent {
+        [*] --> Diagnosis: load full task context
+        Diagnosis --> Decision: causes + evidence + confidence
+        Decision --> Validation: candidate solution
+        Validation --> Decision: fails, try next option
+        Validation --> [*]: passes
+    }
+
+    ProblemSolvingAgent --> HumanApproval: save PENDING recommendation
+    HumanApproval --> ExecuteAction: APPROVED
+    HumanApproval --> LogRejection: REJECTED
+    ExecuteAction --> UpdateDashboard: validate, update DB
+    LogRejection --> UpdateDashboard: audit only
+    UpdateDashboard --> [*]

@@ -1,0 +1,32 @@
+INFO:     127.0.0.1:59955 - "GET /api/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59955 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57246 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64881 - "GET /assets/setup-guide.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50866 - "GET /assets/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50866 - "GET /assets/task-fields.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64881 - "GET /assets/setup-guide.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64881 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63746 - "POST /api/recommendations/2/decision HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63746 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63746 - "POST /api/recommendations/1/decision HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:63746 - "POST /api/recommendations/1/decision HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:63746 - "POST /api/recommendations/1/decision HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63746 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54910 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49248 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49248 - "GET /api/tasks/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49256 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49256 - "GET /api/tasks/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56246 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60045 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60045 - "GET /assets/setup-guide.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60929 - "GET /assets/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59758 - "GET /assets/theme.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53055 - "GET /assets/appearance.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61922 - "GET /assets/appearance-init.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51931 - "GET /assets/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51931 - "GET /assets/appearance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51931 - "GET /assets/tokens.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60045 - "GET /assets/task-fields.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61922 - "GET /assets/setup-guide.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61922 - "GET /api/workspace HTTP/1.1" 200 OK

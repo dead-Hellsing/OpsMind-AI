@@ -1,0 +1,17 @@
+flowchart TB
+    MGR(["👤 Manager"])
+    UI["<b>Browser workspace</b><br/>frontend/ · HTML, CSS, JavaScript"]
+    BE["<b>FastAPI (web_api.py) and Python services</b><br/>employee / project / task services<br/>Calculations: skill match · score · expected progress · risk<br/>Approved-action executor (validate → execute)"]
+    AI["<b>AI Layer — agents/ (LangGraph)</b><br/>workflow.py (state graph + approval interrupt)<br/>Operations Agent · Problem-Solving Agent"]
+    LLM(["☁️ Gemini API"])
+    DAL["<b>Data Access Layer — database/</b><br/>db.py (connection, init) · queries.py (read / write functions)"]
+    SQL[("SQLite — opsmind.db<br/>10 tables")]
+
+    MGR --> UI
+    UI --> BE
+    UI --> AI
+    AI --> BE
+    AI <--> LLM
+    BE --> DAL
+    AI --> DAL
+    DAL --> SQL

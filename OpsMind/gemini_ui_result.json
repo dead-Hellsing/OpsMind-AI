@@ -1,0 +1,11 @@
+{
+  "mode": "live Gemini via Streamlit AppTest",
+  "stage": "Analyze delay",
+  "before": {
+    "assigned_to": 2,
+    "deadline": "2026-11-22"
+  },
+  "risk": "Critical",
+  "status": "INCOMPLETE",
+  "error": "Model request failed (ConnectError): [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+}

@@ -1,0 +1,59 @@
+INFO:     127.0.0.1:53902 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53902 - "GET /assets/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53902 - "GET /assets/setup-guide.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53902 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53902 - "GET /api/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53906 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53906 - "GET /assets/appearance-init.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53908 - "GET /assets/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53910 - "GET /assets/appearance.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53909 - "GET /assets/theme.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53912 - "GET /assets/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53911 - "GET /assets/setup-guide.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53906 - "GET /assets/appearance.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53912 - "GET /assets/tokens.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53910 - "GET /assets/setup-guide.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53910 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53910 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63611 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63611 - "GET /assets/appearance-init.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53660 - "GET /assets/appearance.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59679 - "GET /assets/setup-guide.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60406 - "GET /assets/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59982 - "GET /assets/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65063 - "GET /assets/theme.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59679 - "GET /assets/tokens.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59982 - "GET /assets/appearance.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59679 - "GET /assets/setup-guide.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59679 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59679 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59679 - "GET /api/export/tasks.csv HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57559 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55177 - "GET /assets/setup-guide.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52557 - "GET /assets/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52557 - "GET /assets/setup-guide.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52557 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62619 - "POST /api/tasks HTTP/1.1" 201 Created
+INFO:     127.0.0.1:62619 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55497 - "POST /api/tasks HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55497 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65467 - "GET /api/tasks/5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65084 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65084 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62301 - "GET /assets/task-fields.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62301 - "GET /assets/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53556 - "GET /assets/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64561 - "GET /assets/setup-guide.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53556 - "GET /assets/setup-guide.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64561 - "GET /assets/task-fields.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64561 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49972 - "POST /api/tasks/6/plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49972 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56137 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56137 - "GET /api/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53887 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53693 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53693 - "GET /api/workspace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53693 - "GET /api/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56600 - "GET /api/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52009 - "GET /api/settings HTTP/1.1" 200 OK

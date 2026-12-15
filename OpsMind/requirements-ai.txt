@@ -1,0 +1,5 @@
+-r requirements-core.txt
+langchain-core>=0.3,<2
+langchain-openai>=0.3,<2
+langchain-google-genai>=2,<5
+langgraph>=0.2,<2

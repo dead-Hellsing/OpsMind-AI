@@ -7,6 +7,7 @@ import csv
 import io
 import logging
 import sqlite3
+import os
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.encoders import jsonable_encoder
@@ -100,7 +101,15 @@ async def lifespan(app):
 
 
 app = FastAPI(title="OpsMind API", version="2.0.0", lifespan=lifespan, docs_url=None, redoc_url=None)
-app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "[::1]", "testserver"])
+allowed_hosts = ["localhost", "127.0.0.1", "[::1]", "testserver"]
+
+render_host = os.getenv("RENDER_EXTERNAL_HOSTNAME")
+
+if render_host:
+    allowed_hosts.append(render_host)
+
+app.add_middleware(TrustedHostMiddleware, allowed_hosts=allowed_hosts)
+
 
 
 @app.middleware("http")
